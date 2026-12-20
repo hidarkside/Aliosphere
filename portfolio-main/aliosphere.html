@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aliosphere is an independent digital agency building distinctive brands and digital experiences.">
+  <meta name="theme-color" content="#10130f">
+  <title>Aliosphere — Make your next move</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="aliosphere.css">
+  <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
+  <script>
+    const botpressApi = window.botpress;
+    const initBotpress = botpressApi.init.bind(botpressApi);
+    const themedBotpressApi = Object.create(botpressApi);
+    Object.defineProperty(themedBotpressApi, "init", {
+      value: (options) => initBotpress({
+        ...options,
+        configuration: {
+          ...options.configuration,
+          color: "#c8fb68",
+          themeMode: "dark",
+          fontFamily: "DM Sans"
+        }
+      })
+    });
+    window.botpress = themedBotpressApi;
+  </script>
+  <script src="https://files.bpcontent.cloud/2026/11/30/08/20261130085509-LK44M0R9.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="aliosphere.html" aria-label="Aliosphere home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>aliosphere<span class="brand-period">.</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#work">Selected work</a>
+      <a href="#studio">Our studio</a>
+    </nav>
+    <a class="header-cta" href="#contact">Contact us <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="availability-dot"></span> Independent creative & digital agency</p>
+        <h1 id="hero-title">Make your<br>next move <span class="headline-accent">matter.</span></h1>
+        <p class="hero-description">We turn ambitious ideas into brands and digital experiences people remember. Thoughtfully made, built to move you forward.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#services">Explore services <span aria-hidden="true">↘</span></a>
+          <a class="button button-secondary" href="#contact">Get started <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Small team. Big-picture thinking.</span></div>
+      </div>
+
+      <div class="hero-visual" aria-label="Abstract Aliosphere brand artwork">
+        <div class="visual-glow"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="visual-core"><span>A</span></div>
+        <div class="visual-label label-top"><span>01 / 03</span><span>Ideas in motion</span></div>
+        <div class="visual-label label-bottom"><span>BRAND × DIGITAL</span><span class="label-spark">✳</span></div>
+        <span class="visual-star star-one">✳</span>
+        <span class="visual-star star-two">✳</span>
+      </div>
+      <div class="hero-index"><span>SCROLL TO EXPLORE</span><span class="index-line"></span><span>01 — 04</span></div>
+    </section>
+
+    <section class="intro-section reveal" id="studio">
+      <p class="section-kicker">A little different, by design</p>
+      <div class="intro-content">
+        <h2>Good work gets noticed.<br><span>Great work gets you somewhere.</span></h2>
+        <p>We're Aliosphere: an independent agency for brands ready to find their edge. Strategy, design and technology, working as one to make your next chapter your best one yet.</p>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-kicker">What we do</p>
+          <h2>Built around<br><span>what's next.</span></h2>
+        </div>
+        <p>One close-knit team, from the first big question to the final pixel.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <span class="service-number">01</span>
+          <div class="service-icon icon-strategy" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>Brand & strategy</h3>
+          <p>Find your focus, own your difference, and give people a reason to believe.</p>
+          <span class="service-tags">Positioning · Identity · Naming</span>
+          <a href="#contact" aria-label="Ask us about brand and strategy">↗</a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">02</span>
+          <div class="service-icon icon-digital" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>Digital experiences</h3>
+          <p>Useful, beautiful digital places that bring your brand closer to your people.</p>
+          <span class="service-tags">Websites · Product · E-commerce</span>
+          <a href="#contact" aria-label="Ask us about digital experiences">↗</a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-number">03</span>
+          <div class="service-icon icon-growth" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>Creative & growth</h3>
+          <p>Ideas with momentum, designed to turn more attention into meaningful action.</p>
+          <span class="service-tags">Campaigns · Content · Activation</span>
+          <a href="#contact" aria-label="Ask us about creative and growth">↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="work-heading reveal">
+        <div><p class="section-kicker">A few things we've made</p><h2>Work that <span>moves.</span></h2></div>
+        <a class="text-arrow" href="#contact">Have a project in mind? <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="work-grid">
+        <article class="work-card work-card-wide reveal">
+          <a href="#contact" aria-label="Discuss a brand project with Aliosphere">
+            <div class="work-art work-art-one"><span class="work-art-kicker">A NEW KIND OF EVERYDAY</span><span class="work-art-title">good<br>things.</span><span class="work-art-circle"></span><span class="work-art-caption">GOOD THINGS MARKET — BRAND WORLD</span></div>
+            <div class="work-meta"><div><h3>Good Things Market</h3><span>Brand strategy · Identity</span></div><b>↗</b></div>
+          </a>
+        </article>
+        <article class="work-card reveal">
+          <a href="#contact" aria-label="Discuss a digital project with Aliosphere">
+            <div class="work-art work-art-two"><span class="work-art-kicker">MOVE WITH INTENTION</span><span class="work-art-title">Morrow</span><span class="morrow-sun"></span><span class="work-art-caption">MORROW — DIGITAL EXPERIENCE</span></div>
+            <div class="work-meta"><div><h3>Morrow</h3><span>Digital strategy · Website</span></div><b>↗</b></div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section reveal" id="contact">
+      <p class="section-kicker">The next move is yours</p>
+      <div class="contact-content">
+        <h2>Let's make<br><span>something matter.</span></h2>
+        <div class="contact-action">
+          <p>Got a spark of an idea or a challenge to untangle? We’d love to hear about it.</p>
+          <a class="button button-primary" href="mailto:hello@aliosphere.agency?subject=Let%27s%20work%20together">Get started <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <footer class="site-footer">
+        <a class="brand footer-brand" href="aliosphere.html" aria-label="Aliosphere home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>aliosphere<span class="brand-period">.</span></span>
+        </a>
+        <span>Independent by nature. Connected by design.</span>
+        <a href="mailto:hello@aliosphere.agency">hello@aliosphere.agency ↗</a>
+      </footer>
+    </section>
+  </main>
+
+  <script src="aliosphere.js"></script>
+</body>
+</html>
